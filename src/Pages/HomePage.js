@@ -1,5 +1,4 @@
 import React from 'react';
-import { useState, useEffect } from 'react';
 
 import { Header } from '../Components/Header/Header.js';
 import { Navigation } from '../Components/Navigation/Navigation.js';

@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import './Footer.css'
 
 import {BsLinkedin} from 'react-icons/bs';
@@ -6,18 +7,24 @@ import {FiInstagram} from 'react-icons/fi';
 import {IoLogoTwitter} from 'react-icons/io';
 
 export const Footer = () => {
+    const year = new Date().getFullYear();
+
     return (
         <footer>
-            <a href="#" className="footer__logo">MIKI</a>
+            <div className="footer__top">
+                <div>
+                    <Link to="/" className="footer__logo">MIKI PEJIC</Link>
+                    <p className="footer__intro">Full-stack developer building practical products with clean UX and reliable code.</p>
+                </div>
+                <a className="footer__email" href="mailto:miki.pejic@gmail.com">miki.pejic@gmail.com</a>
+            </div>
 
             <ul className="permalinks">
-                <li><a href="#">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#testimonials">Testimonials</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><Link to="/">Home</Link></li>
+                <li><Link to="/my-work">My Work</Link></li>
+                <li><Link to="/blog">Blog</Link></li>
+                <li><Link to="/about-me">About Me</Link></li>
+                <li><Link to="/art-gallery">Art Gallery</Link></li>
             </ul>
 
             <div className="footer__socials">
@@ -27,7 +34,7 @@ export const Footer = () => {
             </div>
 
             <div className="footer__copyright">
-                <small>&copy; Miki</small>
+                <small>&copy; {year} Miki Pejic. All rights reserved.</small>
             </div>
         </footer>
     )

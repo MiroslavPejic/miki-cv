@@ -9,7 +9,7 @@ import { HeaderSocials } from './HeaderSocials.js';
 
 export const Header = () => {
     return (
-        <header>
+        <header className="home-header">
           <div className="container header__container">
             
             <h5>I'm</h5>

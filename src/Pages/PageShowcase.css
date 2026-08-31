@@ -1,0 +1,75 @@
+.page-shell {
+  min-height: calc(100vh - 76px);
+  padding: 2.5rem 1rem 3.5rem;
+}
+
+.page-content {
+  width: min(1050px, 95%);
+  margin: 0 auto;
+}
+
+.page-hero {
+  margin: 0 auto 2rem;
+  padding: 2rem;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(79, 209, 197, 0.15), rgba(255, 179, 71, 0.15));
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: left;
+}
+
+.page-kicker {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  color: var(--color-accent);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.page-hero h1 {
+  font-size: clamp(1.8rem, 3.6vw, 3rem);
+  margin-bottom: 0.5rem;
+}
+
+.page-hero p {
+  color: var(--color-light);
+  max-width: 760px;
+}
+
+.page-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.page-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 16px;
+  padding: 1.1rem;
+  text-align: left;
+}
+
+.page-card h3 {
+  margin-bottom: 0.3rem;
+}
+
+.page-card p {
+  color: var(--color-light);
+}
+
+.page-meta {
+  margin-top: 0.65rem;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+@media screen and (max-width: 700px) {
+  .page-shell {
+    padding-top: 1.25rem;
+  }
+
+  .page-hero {
+    padding: 1.2rem;
+  }
+}

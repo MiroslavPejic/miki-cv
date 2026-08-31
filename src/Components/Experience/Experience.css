@@ -5,16 +5,19 @@
 }
 
 .experience__container > div {
-    background: var(--color-bg-variant);
+    background: linear-gradient(160deg, rgba(26, 37, 64, 0.9), rgba(15, 23, 42, 0.92));
     padding: 2.4rem 5rem;
     border-radius:  2rem;
-    border: 1px solid transparent;
-    transition: var(--var-transition);
+    border: 1px solid var(--color-border);
+    box-shadow: 0 14px 36px var(--color-shadow);
+    transition: var(--transition);
 }
 
 .experience__container > div:hover {
-    background: transparent;
+    background: linear-gradient(160deg, rgba(26, 37, 64, 0.98), rgba(15, 23, 42, 0.98));
     border-color: var(--color-primary-variant);
+    box-shadow: 0 20px 42px rgba(2, 6, 23, 0.62);
+    transform: translateY(-4px);
     cursor: default;
 }
 

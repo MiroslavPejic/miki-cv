@@ -1,4 +1,4 @@
-header {
+.home-header {
     height: 100vh;
     padding-top: 7rem;
     overflow: hidden;
@@ -70,14 +70,14 @@ header {
 
 /* ====== MEDIA QUERIES (Medium) ===== */
 @media screen and (max-width: 1024px) {
-    header {
+    .home-header {
         height: 68vh;
     }
 }
 
 /* ====== MEDIA QUERIES (Medium) ===== */
 @media screen and (max-width: 600px) {
-    header {
+    .home-header {
         height: 100vh;
     }
 

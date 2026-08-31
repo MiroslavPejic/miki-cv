@@ -5,21 +5,25 @@
 }
 
 .portfolio__item {
-    background: var(--color-bg-variant);
+    background: linear-gradient(165deg, rgba(26, 37, 64, 0.9), rgba(15, 23, 42, 0.92));
     padding: 1.2rem;
     border-radius: 2rem;
-    border: 1px solid transparent;
+    border: 1px solid var(--color-border);
+    box-shadow: 0 14px 34px var(--color-shadow);
     transition: var(--transition);
 }
 
 .portfolio__item:hover {
-    border-color: var(--color-primary-variant);
-    background: transparent;
+    border-color: rgba(56, 189, 248, 0.45);
+    background: linear-gradient(165deg, rgba(26, 37, 64, 1), rgba(15, 23, 42, 1));
+    box-shadow: 0 22px 46px rgba(2, 6, 23, 0.64);
+    transform: translateY(-5px);
 }
 
 .portfolio__item-imate {
     border-radius: 1.5rem;
     overflow: hidden;
+    border: 1px solid rgba(148, 163, 184, 0.28);
 }
 
 .portfolio__item h3 {

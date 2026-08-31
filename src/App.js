@@ -1,5 +1,4 @@
 import React from 'react'
-import { useState, useEffect } from 'react';
 import {
   BrowserRouter,
   Routes,
@@ -8,10 +7,12 @@ import {
 
 import {HomePage} from './Pages/HomePage.js';
 import {ArtGallery} from './Pages/ArtGallery.js';
+import { MyWorkPage } from './Pages/MyWorkPage.js';
+import { BlogPage } from './Pages/BlogPage.js';
+import { AboutMePage } from './Pages/AboutMePage.js';
 
-import { Navbar } from './Components/Navbar.js';
-import { NavSideBar } from './Components/NavSideBar/NavSideBar.js';
 import { NavbarTop } from './Components/NavbarTop/NavbarTop.js';
+import './App.css';
 
 
 function App() {
@@ -20,14 +21,16 @@ function App() {
       <>
         <div className="App">
           <BrowserRouter>
-          <NavbarTop/>
-            <Routes>
-              <Route path="/" element={<HomePage/>}/>
-              <Route path="/my-work" element={<h1 style={{textAlign: 'center'}}>My Work</h1>}/>
-              <Route path="/blog" element={<h1 style={{textAlign: 'center'}}>Blog</h1>}/>
-              <Route path="/about-me" element={<h1 style={{textAlign: 'center'}}>About Me</h1>}/>
-              <Route path="/art-gallery" element={<ArtGallery/>}/>
-            </Routes>
+            <NavbarTop/>
+            <main className="app__page-content">
+              <Routes>
+                <Route path="/" element={<HomePage/>}/>
+                <Route path="/my-work" element={<MyWorkPage/>}/>
+                <Route path="/blog" element={<BlogPage/>}/>
+                <Route path="/about-me" element={<AboutMePage/>}/>
+                <Route path="/art-gallery" element={<ArtGallery/>}/>
+              </Routes>
+            </main>
           </BrowserRouter>
         </div>
       </>
