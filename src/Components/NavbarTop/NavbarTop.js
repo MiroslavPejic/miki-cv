@@ -16,6 +16,7 @@ const externalLinks = [
   { href: 'https://main.d2bk2zp4dcjv9g.amplifyapp.com/', label: 'Ski Bookings' },
   { href: 'https://main.d1byw4xc5jg2zw.amplifyapp.com/', label: 'Backstreet Barbers' },
   { href: 'https://main.d2kbu11rec6yhm.amplifyapp.com/login', label: 'SYC Review App' },
+  { href: 'https://main.d26ezeixwcqam4.amplifyapp.com/', label: 'Stock dashboard' }
 ];
 
 export const NavbarTop = () => {
